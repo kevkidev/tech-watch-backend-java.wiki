@@ -20,12 +20,13 @@ https://dev.java/evolution/
 - v10 : `type inference : var ✅`
 - v11 : `type inference lambda : var ✅`
 - v12 : `switch (preview) 🌀`
-- v13 : `switch (preview 2) 🌀`, `text blocks (preview) 🌀`
+- v13 : `switch (preview) 🌀`, `text blocks (preview) 🌀`
 - v14 : `switch ✅`, `text blocks (preview) 🌀`, `records classes (preview) 🌀`, `instanceof (preview) 🌀`
 - v15 : `sealed classes (preview) 🌀`, `record classes (preview) 🌀`, `instanceof (preview) 🌀`, `text blocks ✅`
 - v16 : `sealed classes (preview) 🌀`, `record classes ✅`, `instanceof ✅`, `text blocks ✅`
 - v17 : `sealed classes ✅`, `matching switch (preview) 🌀`
 - v18 : `matching switch (preview) 🌀`
+- v19 : `matching switch (preview) 🌀`, `record patterns (preview) 🌀`
 
 # Switch Expressions 
 - Previewed from v12 permanent from v14
