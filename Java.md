@@ -28,3 +28,145 @@ https://dev.java/evolution/
 - v18 : `matching switch (preview) 🌀`
 - v19 : `matching switch (preview) 🌀`, `record patterns (preview) 🌀`
 
+
+### Java 9 example
+```java
+package kevkidev.demo.java9;
+
+public class PizzaV9 {
+
+	private static class Pizzeria implements AutoCloseable {
+
+		@Override
+		public void close() throws Exception {
+			System.out.println("Pizzeria closed.");
+		}
+
+		@SafeVarargs // before v9 : only to methods that cannot be overridden and
+		private void build(String... pizzaNames) {// now it's possible on private methods
+			for (String name : pizzaNames) {
+				System.out.println("Building " + name);
+			}
+		}
+	}
+
+	private interface IPizzeria<T> {
+		public void open(T value);
+
+		/*
+		 * Private interface methods are supported. This support allows nonabstract
+		 * methods of an interface to share code between them.
+		 */
+		private void commonCode() {
+
+		}
+
+		default void method() {
+			commonCode();
+		}
+	}
+
+	public static void main(String[] args) throws Exception {
+		System.out.println("Starting...");
+
+		// final pizzeria
+		Pizzeria pizzeria = new Pizzeria();
+		// effectivily final pizzeria
+		final Pizzeria pizzeria2 = new Pizzeria();
+
+		// java 8
+		try (Pizzeria p1 = pizzeria; Pizzeria p2 = pizzeria2;) {
+			System.out.println("with v8");
+		}
+
+		// java 9
+		try (pizzeria; pizzeria2) {
+			System.out.println("with v9+");
+			pizzeria.build("Rene", "Royale", "Orientale");
+		}
+
+		// You can use diamond syntax in conjunction with anonymous inner classes.
+		IPizzeria<String> oo = new IPizzeria<>() { // <> not possible before v9
+
+			@Override
+			public void open(String value) {
+				// TODO Auto-generated method stub
+			}
+		};
+
+		// The underscore character is not a legal name.
+		int _ = 0; // it doesn't compile
+	}
+}
+
+```
+
+### Java 10 + example
+```java
+package kevkidev.demo.java10;
+
+import java.util.Arrays;
+
+public class PizzaV10 {
+
+	@FunctionalInterface
+	private static interface Make {
+		void make(int value);
+	}
+
+	private static class Pizzeria implements AutoCloseable {
+
+		@Override
+		public void close() throws Exception {
+			System.out.println("Closed");
+		}
+
+		void make(Make maker) {
+			maker.make(5);
+		}
+
+	}
+
+	private static class Var {
+
+	}
+
+	// private static interface var { // wrong
+	// }
+
+	public static void main(String[] args) throws Exception {
+		System.out.println("Starting v10...");
+
+		// A new identifier named var is now available for local variables with non-null
+		// initializers. Using this identifier, the type of the variable is inferred
+		// from the context. The code from the previous example can be rewritten as
+		// shown in the following example:
+		var pizzeria = new Pizzeria();
+
+		// var is a reserved type name, not a keyword, which means that existing code
+		// that uses var as a variable, method, or package name is not affected
+		{
+			var var = 0; // it's okay
+		}
+
+		{
+			var var = new Var(); // it's okay
+		}
+
+		Var var = new Var(); // it's okay
+
+		var pizzas = Arrays.asList("Rene", "Royale", "Orientale");
+
+		// var with try
+		try (var piz = new Pizzeria();) {
+			System.out.println("with v10+");
+		}
+
+		var piz = new Pizzeria();
+		Make callback = (var val) -> { // var possible from v11
+			System.out.println(val);
+		};
+		piz.make(callback);
+	}
+}
+```
