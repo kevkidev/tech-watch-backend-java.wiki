@@ -101,7 +101,7 @@ public class PizzaV9 {
 
 ```
 
-### Java 10 + example
+### Java 10 + example (en cours...)
 ```java
 package kevkidev.demo.java10;
 
