@@ -101,13 +101,13 @@ public class PizzaV9 {
 
 ```
 
-### Java 10 + example (in progress...)
+### Java 10+ example (in progress...)
 ```java
 package kevkidev.demo.java10;
 
 import java.util.Arrays;
 
-public class PizzaV10 {
+public class PizzaV10Next {
 
 	@FunctionalInterface
 	private static interface Make {
