@@ -28,6 +28,3 @@ https://dev.java/evolution/
 - v18 : `matching switch (preview) 🌀`
 - v19 : `matching switch (preview) 🌀`, `record patterns (preview) 🌀`
 
-# Switch Expressions 
-- Previewed from v12 permanent from v14
-
