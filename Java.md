@@ -17,12 +17,12 @@ https://dev.java/evolution/
 
 ### Keywords:
 - v9 : `modules Jigsaw`, `try-with-resources`, `@SafeVarargs`, `Anonymous class : diamond <>`, `naming : Underscore`, `interface : private method`
-- v10 : `type inference : var`
-- v11 : `type inference lambda : var`
-- v12 : `switch (preview)`
-- v13 : `switch (preview 2)`, `text blocks (preview)`
-- v14 : `switch (preview 2)`, `text blocks (preview)`
-
+- v10 : `type inference : var ✅`
+- v11 : `type inference lambda : var ✅`
+- v12 : `switch (preview) 🌀`
+- v13 : `switch (preview 2) 🌀`, `text blocks (preview) 🌀`
+- v14 : `switch ✅`, `text blocks (preview) 🌀`, `records classes (preview) 🌀`, `instanceof (preview) 🌀`
+- v15 : `sealed classes (preview) 🌀`, `record classes (preview) 🌀`, `instanceof (preview) 🌀`, `text blocks ✅`
 # Switch Expressions 
 - Previewed from v12 permanent from v14
 
