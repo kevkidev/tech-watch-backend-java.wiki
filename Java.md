@@ -13,4 +13,6 @@ https://dev.java/evolution/
 ## Java 8 à 11
 https://blog.engineering.publicissapient.fr/2018/09/25/de-java-8-a-11-nouveautes-et-conseils-pour-migrer/
 
-## Java 9 changes
+## Laguages updates
+1. Java 9 : https://docs.oracle.com/javase/9/language/toc.htm#JSLAN-GUID-B06D7006-D9F4-42F8-AD21-BF861747EDCF
+2. Java 10 : 
