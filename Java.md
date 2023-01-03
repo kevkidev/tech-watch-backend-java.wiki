@@ -19,16 +19,17 @@ https://dev.java/evolution/
 ### Keywords:
 - v9 : `modules Jigsaw`, `try-with-resources`, `@SafeVarargs`, `Anonymous class : diamond <>`, `naming : Underscore`, `interface : private method`
 - v10 : `type inference : var ✅`
-- v11 : `type inference lambda : var ✅`
+- v11 LTS : `type inference lambda : var ✅`
 - v12 : `switch (preview) 🌀`
 - v13 : `switch (preview) 🌀`, `text blocks (preview) 🌀`
 - v14 : `switch ✅`, `text blocks (preview) 🌀`, `records classes (preview) 🌀`, `instanceof (preview) 🌀`
 - v15 : `sealed classes (preview) 🌀`, `record classes (preview) 🌀`, `instanceof (preview) 🌀`, `text blocks ✅`
 - v16 : `sealed classes (preview) 🌀`, `record classes ✅`, `instanceof ✅`, `text blocks ✅`
-- v17 : `sealed classes ✅`, `matching switch (preview) 🌀`
+- v17 LTS: `sealed classes ✅`, `matching switch (preview) 🌀`
 - v18 : `matching switch (preview) 🌀`
 - v19 : `matching switch (preview) 🌀`, `record patterns (preview) 🌀`
-
+- v20 : (coming soon) march 2023 📆 
+- v21 LTS : (coming soon) sept 2023 📆 
 
 ### Java 9 example
 ```java
