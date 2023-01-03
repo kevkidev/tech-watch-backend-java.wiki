@@ -1,9 +1,8 @@
-# Java language updates
 - Java 9 -  Modular dev : https://www.youtube.com/watch?v=rfOjch4p0Po
 - article-Java 8 à 11 : https://blog.engineering.publicissapient.fr/2018/09/25/de-java-8-a-11-nouveautes-et-conseils-pour-migrer/
 - v9 to v19 : https://docs.oracle.com/en/java/javase/19/language/java-language-changes.html#GUID-1D8E4E08-A03C-4462-9801-26152159EE55
 
-### Keywords:
+# Keywords:
 - v9 : `modules Jigsaw`, `try-with-resources`, `@SafeVarargs`, `Anonymous class : diamond <>`, `naming : Underscore`, `interface : private method`
 - v10 : `type inference : var ✅`
 - v11 LTS : `type inference lambda : var ✅`
@@ -18,7 +17,7 @@
 - v20 : (coming soon) march 2023 📆 
 - v21 LTS : (coming soon) sept 2023 📆 
 
-### Java 9 example
+# Java 9 example
 ```java
 public class PizzaV9 {
 	private static class Pizzeria implements AutoCloseable {
@@ -73,7 +72,7 @@ public class PizzaV9 {
 }
 ```
 
-### Java 11 example
+# Java 11 example
 ```java
 public class PizzaV11 {
 	@FunctionalInterface
@@ -123,7 +122,7 @@ public class PizzaV11 {
 }
 ```
 
-### Java 14 example: Switch expressions
+# Java 14 example: Switch expressions
 https://docs.oracle.com/en/java/javase/14/language/switch-expressions.html
 
 ```java
@@ -200,7 +199,7 @@ public class PizzaV14 {
 }
 ```
 
-### Java 15 example: Text Blocks
+# Java 15 example: Text Blocks
 https://docs.oracle.com/en/java/javase/14/text-blocks/index.html
 ```java
 ```
