@@ -11,3 +11,6 @@ https://dev.java/evolution/
 
 # Laguages updates
 see : [Java language updates](1.1-Java-language-updates)
+
+# Core Libraries Updates
+see : [Core Lib Updates](1.2-Core-Lib-Updates)
