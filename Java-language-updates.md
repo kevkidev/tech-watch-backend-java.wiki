@@ -1,4 +1,4 @@
-#Java language updates
+# Java language updates
 - Java 9 -  Modular dev : https://www.youtube.com/watch?v=rfOjch4p0Po
 - article-Java 8 à 11 : https://blog.engineering.publicissapient.fr/2018/09/25/de-java-8-a-11-nouveautes-et-conseils-pour-migrer/
 - v9 to v19 : https://docs.oracle.com/en/java/javase/19/language/java-language-changes.html#GUID-1D8E4E08-A03C-4462-9801-26152159EE55
