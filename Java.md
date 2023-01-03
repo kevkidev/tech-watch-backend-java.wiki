@@ -254,7 +254,7 @@ public class PizzaV14 {
 }
 ```
 
-### Java 14 example: Text Blocks
+### Java 15 example: Text Blocks
 https://docs.oracle.com/en/java/javase/14/text-blocks/index.html
 ```java
 
