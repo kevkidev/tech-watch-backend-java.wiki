@@ -10,4 +10,4 @@ https://medium.com/tag/java
 https://dev.java/evolution/
 
 # Laguages updates
-see : [Java language updates](java-language-updates)
+see : [Java language updates](1.1-Java-language-updates)
