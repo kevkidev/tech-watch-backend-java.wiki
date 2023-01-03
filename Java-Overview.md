@@ -1,15 +1,13 @@
-# Java
-
-## Géneral
+# Géneral
 https://medium.com/tag/java
 
-## Releases
+# Releases
 1. docs: https://docs.oracle.com/en/java/javase/index.html
 2. history: https://dev.java/download/releases/
 3. LTS versions roadmap: https://www.oracle.com/java/technologies/java-se-support-roadmap.html#:~:text=Java%20SE%207%2C%208%2C%2011,Java%2021%20in%20September%202023.
  
-## Evolution
+# Evolution
 https://dev.java/evolution/
 
-## Laguages updates
+# Laguages updates
 see : [Java language updates](java-language-updates)
