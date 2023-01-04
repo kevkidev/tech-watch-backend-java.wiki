@@ -1,0 +1,2 @@
+- MS learn : https://learn.microsoft.com/fr-fr/
+- Cloud native computing foundation : https://www.cncf.io/
