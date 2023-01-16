@@ -16,3 +16,7 @@ see : [Java language updates](1.1-Java-language-updates)
 
 # Core Libraries Updates
 see : [Core Lib Updates](1.2-Core-Lib-Updates)
+
+# Security
+- code : https://www.oracle.com/java/technologies/javase/seccodeguide.html
+- general : https://docs.oracle.com/en/java/javase/19/security/java-security-overview1.html#GUID-65C96219-B2AB-4205-808E-5B41CB2AD694
