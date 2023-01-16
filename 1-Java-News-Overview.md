@@ -1,5 +1,6 @@
 # Géneral
-https://medium.com/tag/java
+- https://medium.com/tag/java
+- https://dev.java/learn/watchlisten/
 
 # Releases
 1. docs: https://docs.oracle.com/en/java/javase/index.html
